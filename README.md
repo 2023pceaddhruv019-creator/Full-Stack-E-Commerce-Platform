@@ -3,15 +3,11 @@
 Open-source single-store shop built with Next.js and Express. Includes auth, catalog, cart, Stripe checkout, orders, admin analytics, and real-time chat.
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Live Demo](https://img.shields.io/badge/Demo-Live-0070f3)](https://agent-6a3e1083e682e073--enchanting-sundae-d8ddc0.netlify.app/)
 
-**[Live demo](https://agent-6a3e1083e682e073--enchanting-sundae-d8ddc0.netlify.app/)** · **[Local setup](#local-setup)** · [Repository](https://github.com/2023pceaddhruv019-creator/Full-Stack-E-Commerce-Platform)
+**[Local setup](#local-setup)** · [Repository](https://github.com/2023pceaddhruv019-creator/Full-Stack-E-Commerce-Platform)
 
 ![Storefront homepage](assets/screenshots/homepage.png)
 
-## Live Demo
-
-**[▶ View Live Demo](https://agent-6a3e1083e682e073--enchanting-sundae-d8ddc0.netlify.app/)** — Browse the storefront, cart, Stripe checkout, admin dashboard, and more.
 
 ## Screenshots
 
@@ -65,26 +61,6 @@ Open-source single-store shop built with Next.js and Express. Includes auth, cat
 - **Dev experience** — Docker Compose, seed data, env starter docs
 
 ## Deployment status
-
-### Live demo (interactive, no backend)
-
-The storefront is hosted on Netlify with **`NEXT_PUBLIC_DEMO_MODE=true`** — a full in-browser mock (no API/database):
-
-**https://agent-6a3e1083e682e073--enchanting-sundae-d8ddc0.netlify.app/**
-
-- Browse catalog, **sign in** (quick demo accounts on the sign-in page), use **cart**, **mock checkout**, **orders**, and the **admin dashboard**.
-- Data is simulated and stored in `localStorage` until you clear site data.
-- **Live chat** is disabled on the hosted demo (requires Socket.IO + API). Run locally for chat.
-
-**Netlify env for the public demo:** set `NEXT_PUBLIC_DEMO_MODE=true` in the client project settings and redeploy.
-
-Demo accounts (any password works in demo mode):
-
-| Role | Email |
-|------|--------|
-| Customer | `user@example.com` |
-| Admin | `admin@example.com` |
-| Superadmin | `superadmin@example.com` |
 
 ### Full stack (local or self-hosted)
 
