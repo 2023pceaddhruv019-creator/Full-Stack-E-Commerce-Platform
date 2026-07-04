@@ -44,7 +44,7 @@
     "express-mongo-sanitize": "^2.2.0",
     "express-rate-limit": "^7.5.0",
     "express-session": "^1.18.1",
-    "graphql": "^16.10.0",
+    "graphql": "^17.0.2",
     "graphql-tag": "^2.12.6",
     "graphql-tools": "^9.0.18",
     "helmet": "^8.1.0",
